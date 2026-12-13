@@ -1,0 +1,58 @@
+.intro{
+  margin-bottom: 30px;
+  max-width: 700px;
+  line-height: 24px;
+}
+
+h3{
+  color: cyan;
+  margin-top: 25px;
+  margin-bottom: 12px;
+}
+
+.features {
+  margin-left: 20px;
+}
+
+.features li{
+  margin-bottom: 8px;
+}
+
+.specs-table{
+  width: 650px;
+  border-collapse: collapse;
+   /*merges adjacent table cell borders into a single, shared line instead of displaying separate borders with gaps around each cell */
+  background-color: black;
+  margin-bottom: 30px;
+}
+
+.specs-table th, .specs-table td {
+  border: 1px solid cyan;
+  padding: 12px 16px;
+}
+
+.cards{
+  display: flex;
+  gap: 20px;
+}
+
+.cards img{
+  max-height: 160px;
+}
+
+.card{
+  border: 1px solid rgb(68, 134, 134);
+  padding: 20px;
+  background-color: black;
+}
+
+@media (max-width: 500px){
+  .specs-table{
+    width: 400px;
+  }
+
+  .cards{
+    flex-direction: column;
+    width: fit-content;
+  }
+}

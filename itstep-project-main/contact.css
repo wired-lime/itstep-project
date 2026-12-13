@@ -1,0 +1,35 @@
+.intro{
+  margin-top: 25px;
+  margin-bottom: 30px;
+  line-height: 25px;
+}
+
+.contact-form{
+  display: flex;
+  flex-direction: column;
+  max-width: 550px;
+  background-color: black;
+  border: 1px solid cyan;
+  padding: 25px;
+  margin-bottom: 165px;
+}
+
+.contact-form label{
+  color: cyan;
+  font-family: 'jet-brains-mono';
+  margin-bottom: 8px;
+}
+
+.contact-form input, .contact-form textarea{
+  background-color: #1a1a1a;
+  color: white;
+  border: 1px solid greenyellow;
+  padding: 12px;
+  margin-bottom: 40px;
+  font-size: 15px;
+}
+
+.contact-form button{
+  border: none;
+  cursor: pointer;
+}

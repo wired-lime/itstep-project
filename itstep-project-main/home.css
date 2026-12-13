@@ -1,0 +1,54 @@
+.banner {
+  height: 750px;
+  background-image: url('./pictures/deltarune.jpg');
+  background-size: cover;
+  padding: 50px 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.banner h1{
+  font-size: 60px;
+}
+
+.banner-bottom{
+  display: flex;
+  justify-content: space-between;
+}
+
+.banner-bottom p{
+  max-width: 300px;
+  background-color: black;
+  padding: 10px;
+}
+
+.cards{
+  display: flex;
+  gap: 20px;
+}
+
+.card{
+  border: 1px solid rgb(68, 134, 134);
+  padding: 20px;
+}
+
+.card h3{
+  color: cyan;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 500px){
+  .banner{
+    padding: 40px 20px;
+  }
+
+  .banner h1{
+    font-size: 36px
+  }
+  .banner-bottom, .cards{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
